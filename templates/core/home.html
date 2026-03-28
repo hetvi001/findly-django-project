@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Findly</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to right, #0d47a1, #42a5f5);
+            color: white;
+        }
+
+        .navbar {
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-btn a {
+            text-decoration: none;
+            color: white;
+            margin-left: 20px;
+            background: white;
+            color: #0d47a1;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            margin-top: 120px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .buttons a {
+            text-decoration: none;
+            background: white;
+            color: #0d47a1;
+            padding: 12px 25px;
+            margin: 10px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .how-it-works {
+            background: white;
+            color: black;
+            padding: 50px;
+            margin-top: 150px;
+            text-align: center;
+        }
+
+        .steps {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 30px;
+        }
+
+        .step {
+            width: 200px;
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">Findly</div>
+
+    <div class="nav-btn">
+        <a href="{% url 'login' %}">Login</a>
+        <a href="{% url 'signup' %}">Signup</a>
+    </div>
+</div>
+
+<!-- Hero Section -->
+<div class="hero">
+    <h1>Lost Something? Find it with Findly</h1>
+    <p>Report lost items, report found items and connect with people easily.</p>
+
+    <div class="buttons">
+        <a href="{% url 'login' %}">Login</a>
+        <a href="{% url 'signup' %}">Create Account</a>
+    </div>
+</div>
+
+<!-- How It Works -->
+<div class="how-it-works">
+    <h2>How Findly Works</h2>
+
+    <div class="steps">
+        <div class="step">
+            <h3>Step 1</h3>
+            <p>Login or Signup to your account.</p>
+        </div>
+
+        <div class="step">
+            <h3>Step 2</h3>
+            <p>Report Lost or Found Item.</p>
+        </div>
+
+        <div class="step">
+            <h3>Step 3</h3>
+            <p>Find your item easily using dashboard.</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
